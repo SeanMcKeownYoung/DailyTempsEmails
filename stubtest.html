@@ -1,0 +1,170 @@
+<style>
+
+
+.stub {
+  background-color: #577284;
+  float: right;
+  position: fixed;
+  right: 0;
+  text-transform: uppercase;
+  font-family: 'Yanone Kaffeesatz', sans-serif;
+  font-weight: 700;
+  padding: 10px;
+  border: 3px solid #ff8000;
+  margin-right: 1em;
+}
+
+#stublink {
+  color: #F3E0BE;
+  text-decoration: none;
+}
+
+.stub:hover .pagenav {
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: -3px;
+  width: calc(100% + 6px);
+}
+
+.pagenav {
+  background-color: #577284;
+  display: none;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  font-family: 'Yanone Kaffeesatz', sans-serif;
+  font-weight: 700;
+  border: 3px solid #ff8000;
+  border-top: none;
+  padding-bottom: 10px;
+}
+
+.pagenav a {
+  display: block;
+  color: #F3E0BE;
+  padding: 6px 0px 0px 8px;
+}
+
+.pagenav a:hover {
+  box-shadow: inset 5px 0 0 0 #ff8000
+}
+
+body {
+  height: 200vh
+}
+
+;
+@media only screen and (max-width: 670px) {
+  .stub {
+    right: 0;
+    left: auto;
+    top: 0;
+    bottom: auto;
+  }
+  .stub:hover .pagenav {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: -3px;
+  }
+}
+
+</style>
+
+
+
+<body>
+    <script>
+        // Source - https://stackoverflow.com/a/61560741
+// Posted by Aks Jacoves
+// Retrieved 2026-04-03, License - CC BY-SA 4.0
+
+var prevScrollpos = window.pageYOffset;
+window.onscroll = function() {
+  var currentScrollPos = window.pageYOffset;
+  if (prevScrollpos > currentScrollPos) {
+    document.getElementById("stub").style.display = "block";
+  } else {
+    document.getElementById("stub").style.display = "none";
+  }
+  prevScrollpos = currentScrollPos;
+}
+    </script>
+  <div class="stub" id="stub">
+    <div class="pagenav">
+      <a href="#last">
+        <table>
+          <tr>
+            <td>02.19 03.20</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+      <a href="#previous">
+        <table>
+          <tr>
+            <td>02.18 02.19</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+      <a href="#dec17">
+        <table>
+          <tr>
+            <td>12.17 04.18</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+      <a href="#nov17">
+        <table>
+          <tr>
+            <td>11.17 01.18</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+      <a href="#sep16">
+        <table>
+          <tr>
+            <td>09.16 11.17</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+      <a href="#sep15">
+        <table>
+          <tr>
+            <td>09.15 08.16</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+      <a href="#jan15">
+        <table>
+          <tr>
+            <td>01.15 03.16</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+      <a href="#jan14">
+        <table>
+          <tr>
+            <td>01.14 08.15</td>
+            <td>:</td>
+            <td class="two"></td>
+          </tr>
+        </table>
+      </a>
+    </div><a id="stublink" href=#>Pagemenu</a>
+  </div>
+  <script></script>
+</body>
